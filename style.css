@@ -193,6 +193,44 @@ main h2 {
   margin: 0.5rem 0;
 }
 
+
+.timeline-section {
+  padding: 1rem;
+  text-align: center;
+}
+
+.timeline {
+  display: gird;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  margin: 1.5rem 0;
+}
+
+.timeline-item{
+  background-color: #fff8fc;
+  border: 2px dashed #e6a6c8;
+  border-radius: 12px;
+  padding: 1rem;
+}
+
+.timeline-year {
+  font-family: "Unkempt", cursive;
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #b85b91;
+  margin-bottom: 0.5rem;
+}
+
+.timeline-card h3 {
+  color: #b85b91;
+  margin-bottom: 0.5rem;
+}
+
+.timeline-card p {
+  line-height: 1.4;
+}
+
+
 /* tablet */
 @media (min-width: 768px) {
 
@@ -219,7 +257,17 @@ nav a {
 .character-grid {
     grid-template-columns: repeat(2, 1fr);
 }
+
+.timeline {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+.timeline-item {
+    padding: 1.5rem;
+  }
 }
+
+
 
 /* Desktop */
 @media (min-width: 1200px) {
