@@ -365,11 +365,10 @@ nav a {
     grid-template-columns: repeat(4, 1fr);
 }
 
-.movie-grid{
-    grid-template-columns: repeat(4, 1fr);
-  }
+#subtitle-text{
+  font-size: 1.2rem;
+  text-align: left;
+  margin-top: 0.5rem;
+}  
 
-.tv-grid {
-    grid-template-columns: repeat(2, 1fr);
-}
 }
