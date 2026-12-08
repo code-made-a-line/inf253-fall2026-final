@@ -194,6 +194,49 @@ main h2 {
 }
 
 
+.randomizer {
+  text-align: center;
+  padding: 1.5rem;
+}
+
+.random-result {
+  background-color: #fff8fc;
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin: 1.5rem auto;
+  max-width: 350px;
+}
+
+.random-result img {
+  width: 100%;
+  max-width: 180px;
+  height: 180px;
+  object-fit: contain;
+}
+
+.random-result h3 {
+  color: #b85b91;
+  margin-top: 1rem;
+}
+
+#randomizer-button {
+  background-color: #f48fb1;
+  color: white;
+  font-family: "Delius", cursive;
+  font-size: 1rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 20px;
+  padding: 0.8rem 1.5rem;
+  cursor: pointer;
+}
+
+#randomizer-button:hover{
+  background-color: #ad1457;
+}
+
+
+
 .timeline-section {
   padding: 1rem;
   text-align: center;
